@@ -1345,6 +1345,14 @@ textarea {
   --card-color: #d7dfd2;
 }
 
+.flip-grad {
+  --card-color: #d5dcde;
+}
+
+.resume-flip-grid .flip-card:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 .flip-icon {
   display: inline-flex;
   align-items: center;
